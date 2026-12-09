@@ -1,46 +1,57 @@
-Basketball Career Simulator
-
-Created by: Christian Herbert
-Course: CIS 1051 – Introduction to Python
-Year: 2026
+Basketball Career Simulator 2.0
 
 Project Description
 
-Basketball Career Simulator is an interactive Python game that allows users to create a basketball player and play through five possessions. Players can choose between a layup, midrange shot, or three-pointer. Each shot has a different probability of going in.
-
-At the end of the game, the program displays the player’s total points, shots made, shooting percentage, and performance rating.
+Basketball Career Simulator is an interactive Python game that allows users to create a basketball player, compete against computer-controlled teams, improve their skills, and compete for a championship.
 
 How to Play
 
-1. Run the Python program.
-2. Enter your player’s name.
-3. Select a shot during each possession.
-4. View your final statistics and performance rating.
-5. Choose whether to play again.
+1. Enter your player’s name.
+2. Choose your basketball position.
+3. Select layups, midrange shots, or three-pointers during each game.
+4. Compete against five teams throughout the regular season.
+5. Earn upgrade points to improve your shooting abilities.
+6. Win at least three regular-season games to qualify for the championship.
+
+Game Features
+
+* Customizable player and position
+* Computer-controlled opponents
+* Increasing opponent difficulty
+* Live scoreboard
+* Overtime for tied games
+* Player progression and skill upgrades
+* Season results and career statistics
+* Shooting percentage and points per game
+* Input validation
+* Replay option
 
 Python Concepts Used
 
-* Functions
-* Variables
+* Functions and return values
+* Variables and arithmetic operators
+* Lists and dictionaries
 * For and while loops
 * Conditional statements
-* Lists
-* Random numbers
+* Random number generation
 * User input
-* Arithmetic operations
+* String methods
 
-Challenges
+How to Run
 
-One challenge was making sure the program kept track of the player’s score and shooting statistics correctly. I also needed to make sure invalid inputs would not interrupt the game.
+Open the Python program in Runestone and click Run. Follow the instructions displayed in the console.
 
-What I Learned
+The program uses Python’s built-in random module and does not require additional installations.
 
-This project helped me understand how different Python concepts can work together to create an interactive program. I was able to apply functions, loops, and conditional statements to something that interests me outside of class.
+Improvements From the Original Version
 
-What I Enjoyed
+The updated version expands the original basketball shooting game into a complete season simulator. I added computer-controlled opponents, player upgrades, overtime, championship qualification, and more detailed statistics.
 
-I enjoyed combining basketball with programming and creating a game where the results are different each time someone plays.
+Author
 
-Future Improvements
+Christian Herbert
 
-In the future, I would like to add opponents, player upgrades, different difficulty levels, and a full career mode.
+Temple University — Introduction to Python
+
+Fall 2026
+
